@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NOIR STREET | About Us</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Poppins, sans-serif;
+        }
+
+        body {
+
+            background: #111;
+            color: white;
+
+        }
+
+        /* ---------- Header ---------- */
+
+        header {
+
+            position: sticky;
+            top: 0;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            padding: 18px 7%;
+
+            background: #111;
+
+            border-bottom: 2px solid #8B0000;
+
+            z-index: 999;
+
+        }
+
+        .logo {
+
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 42px;
+            letter-spacing: 2px;
+
+        }
+
+        .logo span {
+
+            color: #8B0000;
+
+        }
+
+        nav a {
+
+            text-decoration: none;
+            color: white;
+
+            margin-left: 25px;
+
+            transition: .3s;
+
+        }
+
+        nav a:hover {
+
+            color: #C1121F;
+
+        }
+
+        .right {
+
+            display: flex;
+            gap: 20px;
+
+            align-items: center;
+
+        }
+
+        .material-symbols-outlined {
+
+            cursor: pointer;
+            font-size: 30px;
+
+            transition: .3s;
+
+        }
+
+        .material-symbols-outlined:hover {
+
+            color: #C1121F;
+
+        }
+
+        /* ---------- Hero ---------- */
+
+        .hero {
+
+            height: 60vh;
+
+            background:
+
+                linear-gradient(rgba(0, 0, 0, .65), rgba(0, 0, 0, .7)),
+                url("images/about-banner.jpg");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+
+        }
+
+        .hero h1 {
+
+            font-family: 'Bebas Neue';
+
+            font-size: 90px;
+
+            letter-spacing: 3px;
+
+        }
+
+        .hero p {
+
+            margin-top: 15px;
+
+            font-size: 18px;
+
+            color: #ddd;
+
+        }
+
+        /* ---------- Section ---------- */
+
+        section {
+
+            padding: 70px 8%;
+
+        }
+
+        .title {
+
+            font-family: 'Bebas Neue';
+
+            font-size: 50px;
+
+            letter-spacing: 2px;
+
+            text-align: center;
+
+            margin-bottom: 40px;
+
+        }
+
+        .about-box {
+
+            background: #1A1A1A;
+
+            padding: 40px;
+
+            border-radius: 20px;
+
+            line-height: 35px;
+
+            box-shadow: 0 0 20px rgba(139, 0, 0, .3);
+
+        }
+
+        .about-box:hover {
+
+            box-shadow: 0 0 25px #8B0000;
+
+            transition: .4s;
+
+        }
+
+        .timeline {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+            margin-bottom: 70px;
+        }
+
+        .time-card {
+            background: #1A1A1A;
+            padding: 25px;
+            border-radius: 18px;
+            text-align: center;
+            transition: .3s;
+        }
+
+        .time-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 0 20px #8B0000;
+        }
+
+        .team {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            margin-bottom: 70px;
+        }
+
+        .member {
+            background: #1A1A1A;
+            padding: 20px;
+            text-align: center;
+            border-radius: 18px;
+            transition: .3s;
+        }
+
+        .member:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 0 20px #8B0000;
+        }
+
+        .member img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 15px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .feature {
+            background: #1A1A1A;
+            padding: 25px;
+            text-align: center;
+            border-radius: 18px;
+            transition: .3s;
+        }
+
+        .feature:hover {
+            box-shadow: 0 0 20px #8B0000;
+            transform: translateY(-8px);
+        }
+
+        .feature .material-symbols-outlined {
+            font-size: 45px;
+            color: #C1121F;
+            margin-bottom: 15px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+
+            NOIR <span>STREET</span>
+
+        </div>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+
+            <a href="products.html">Products</a>
+
+            <a href="about.html">About</a>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+        <div class="right">
+
+            <span class="material-symbols-outlined">
+                favorite
+            </span>
+
+            <span class="material-symbols-outlined">
+                shopping_bag
+            </span>
+
+        </div>
+
+    </header>
+
+    <div class="hero">
+
+        <div>
+
+            <h1>ABOUT US</h1>
+
+            <p>
+                Not Just Clothing. It's A Lifestyle.
+            </p>
+
+        </div>
+
+    </div>
+
+    <section>
+
+        <h2 class="title">
+
+            OUR STORY
+
+        </h2>
+
+        <div class="about-box">
+
+            <p>
+
+                NOIR STREET ก่อตั้งขึ้นจากความหลงใหลในแฟชั่นแนว Street Rock
+                เราเชื่อว่าเสื้อผ้าไม่ใช่เพียงสิ่งที่สวมใส่ แต่เป็นตัวแทนของตัวตนและความมั่นใจ
+
+                เราคัดเลือกวัสดุคุณภาพดี ดีไซน์ทันสมัย และผลิตสินค้าอย่างพิถีพิถัน
+                เพื่อให้ทุกคนสามารถแต่งตัวได้อย่างโดดเด่นและมีเอกลักษณ์
+
+            </p>
+
+        </div>
+        <!-- ========================= -->
+        <!-- TIMELINE -->
+        <!-- ========================= -->
+
+        <h2 class="title">
+
+            OUR JOURNEY
+
+        </h2>
+
+        <div class="timeline">
+
+            <div class="time-card">
+
+                <h3>2022</h3>
+
+                <p>
+                    เริ่มต้นจากร้านเสื้อผ้าออนไลน์ขนาดเล็ก
+                    พร้อมความตั้งใจที่จะสร้างแบรนด์ Street Fashion ของคนรุ่นใหม่
+                </p>
+
+            </div>
+
+            <div class="time-card">
+
+                <h3>2023</h3>
+
+                <p>
+                    มียอดลูกค้ากว่า 5,000 คน
+                    และเปิดตัวคอลเลกชัน Oversize Collection
+                </p>
+
+            </div>
+
+            <div class="time-card">
+
+                <h3>2024</h3>
+
+                <p>
+                    ขยายสินค้าเป็น Hoodies, Jackets,
+                    Cargo Pants และ Accessories
+                </p>
+
+            </div>
+
+            <div class="time-card">
+
+                <h3>2026</h3>
+
+                <p>
+                    NOIR STREET
+                    กลายเป็นแบรนด์ Street Rock
+                    ที่ได้รับความนิยมในกลุ่มวัยรุ่น
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- ========================= -->
+        <!-- TEAM -->
+        <!-- ========================= -->
+
+        <h2 class="title">
+
+            OUR TEAM
+
+        </h2>
+
+        <div class="team">
+
+            <div class="member">
+
+                <img src="images/team1.jpg">
+
+                <h3>Alex</h3>
+
+                <p>Founder</p>
+
+            </div>
+
+            <div class="member">
+
+                <img src="images/team2.jpg">
+
+                <h3>James</h3>
+
+                <p>Fashion Designer</p>
+
+            </div>
+
+            <div class="member">
+
+                <img src="images/team3.jpg">
+
+                <h3>Sophia</h3>
+
+                <p>Marketing</p>
+
+            </div>
+
+            <div class="member">
+
+                <img src="images/team4.jpg">
+
+                <h3>Daniel</h3>
+
+                <p>Photographer</p>
+
+            </div>
+
+        </div>
+
+        <!-- ========================= -->
+        <!-- WHY CHOOSE US -->
+        <!-- ========================= -->
+
+        <h2 class="title">
+
+            WHY CHOOSE US
+
+        </h2>
+
+        <div class="feature-grid">
+
+            <div class="feature">
+
+                <span class="material-symbols-outlined">
+
+                    verified
+
+                </span>
+
+                <h3>Premium Quality</h3>
+
+                <p>
+
+                    ใช้ผ้าคุณภาพสูง
+                    สวมใส่สบาย
+                    ทนทาน
+
+                </p>
+
+            </div>
+
+            <div class="feature">
+
+                <span class="material-symbols-outlined">
+
+                    local_shipping
+
+                </span>
+
+                <h3>Fast Delivery</h3>
+
+                <p>
+
+                    จัดส่งรวดเร็ว
+                    ทั่วประเทศไทย
+
+                </p>
+
+            </div>
+
+            <div class="feature">
+
+                <span class="material-symbols-outlined">
+
+                    favorite
+
+                </span>
+
+                <h3>Modern Design</h3>
+
+                <p>
+
+                    ดีไซน์ Street Fashion
+                    อัปเดตตามเทรนด์
+
+                </p>
+
+            </div>
+
+            <div class="feature">
+
+                <span class="material-symbols-outlined">
+
+                    support_agent
+
+                </span>
+
+                <h3>Support</h3>
+
+                <p>
+
+                    บริการลูกค้า
+                    ทุกวัน
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- ========================= -->
+        <!-- OUR MISSION -->
+        <!-- ========================= -->
+
+        <section>
+
+            <h2 class="title">
+
+                OUR MISSION
+
+            </h2>
+
+            <div class="about-box">
+
+                <p style="text-align:center;">
+
+                    เราเชื่อว่า "เสื้อผ้า" คือการแสดงตัวตน
+
+                    NOIR STREET มุ่งมั่นสร้างเสื้อผ้าแนว Street Fashion
+                    ที่มีคุณภาพ ดีไซน์ทันสมัย
+                    และช่วยให้ทุกคนมั่นใจในสไตล์ของตัวเอง
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- FOOTER -->
+        <!-- ========================= -->
+
+        <footer>
+
+            <h2 style="font-family:'Bebas Neue';letter-spacing:2px;">
+
+                NOIR STREET
+
+            </h2>
+
+            <p style="margin-top:10px;">
+
+                Wear The Attitude.
+
+            </p>
+
+            <div class="social">
+
+                <a href="#">Facebook</a>
+
+                <a href="#">Instagram</a>
+
+                <a href="#">TikTok</a>
+
+                <a href="#">Line</a>
+
+            </div>
+
+            <p style="margin-top:25px;">
+
+                © 2026 NOIR STREET
+                All Rights Reserved.
+
+            </p>
+
+        </footer>
+
+        <script>
+
+            // Header เปลี่ยนสีเมื่อเลื่อนลง
+            window.addEventListener("scroll", function () {
+
+                const header = document.querySelector("header");
+
+                if (window.scrollY > 50) {
+
+                    header.style.background = "#0A0A0A";
+
+                } else {
+
+                    header.style.background = "#111";
+
+                }
+
+            });
+
+            // เอฟเฟกต์การ์ด
+            const cards = document.querySelectorAll(".member,.feature,.time-card");
+
+            cards.forEach(card => {
+
+                card.addEventListener("mouseenter", () => {
+
+                    card.style.transform = "translateY(-8px)";
+
+                });
+
+                card.addEventListener("mouseleave", () => {
+
+                    card.style.transform = "translateY(0px)";
+
+                });
+
+            });
+
+            // ไอคอนหัวใจ
+            const heart = document.querySelector(".right .material-symbols-outlined");
+
+            heart.addEventListener("click", function () {
+
+                if (this.style.color == "rgb(193, 18, 31)") {
+
+                    this.style.color = "white";
+
+                } else {
+
+                    this.style.color = "#C1121F";
+
+                }
+
+            });
+
+        </script>
+
+</body>
+
+</html>
